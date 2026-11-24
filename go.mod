@@ -4,7 +4,7 @@ go 1.25.7
 
 require (
 	github.com/corazawaf/coraza-coreruleset/coraza/v3 v3.8.1
-	github.com/corazawaf/coraza-coreruleset/crs/v4 v4.30.0
+	github.com/corazawaf/coraza-coreruleset/crs/v4 v4.31.0
 	github.com/corazawaf/coraza-coreruleset/lts/v4 v4.25.2
 	github.com/corazawaf/coraza-coreruleset/plugins v0.1.0
 	github.com/corazawaf/coraza/v3 v3.8.1

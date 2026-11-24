@@ -28,7 +28,20 @@ testoverride:
     920430-5: 'Test has expect_error, Go/http, Envoy and HAProxy return 400'
     920620-1: 'Rule works, log contains 920620. Test expects 200 (Apache behavour)'
     920430-8: 'Unknown HTTP Versions are blocked in HAProxy'
+    920430-11: 'Unknown HTTP Versions are blocked in HAProxy'
+    901630-2: 'Unknown HTTP Versions are blocked in HAProxy'
     920400-1: 'Limited Body content length because of protocol limitations.'
+
+    # Plugin contract tests: they require the CRS test plugin
+    # (tests/regression/plugins/crs-test-plugin-before.conf), not loaded here.
+    901600-1: 'Requires CRS test plugin (tests/regression/plugins)'
+    901600-2: 'Requires CRS test plugin (tests/regression/plugins)'
+    901610-1: 'Requires CRS test plugin (tests/regression/plugins)'
+    901610-2: 'Requires CRS test plugin (tests/regression/plugins)'
+    901620-1: 'Requires CRS test plugin (tests/regression/plugins)'
+    901640-1: 'Requires CRS test plugin (tests/regression/plugins)'
+    901650-1: 'Requires CRS test plugin (tests/regression/plugins)'
+    901660-1: 'Requires CRS test plugin (tests/regression/plugins)'
 
     # XSS tests with raw bytes (\xbc, \xbe) in POST body. Pass upstream
     # but fail through SPOE, likely due to body encoding in transit.

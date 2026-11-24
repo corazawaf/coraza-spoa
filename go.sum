@@ -6,8 +6,8 @@ github.com/corazawaf/coraza-coreruleset v0.0.0-20240226094324-415b1017abdc h1:Ol
 github.com/corazawaf/coraza-coreruleset v0.0.0-20240226094324-415b1017abdc/go.mod h1:7rsocqNDkTCira5T0M7buoKR2ehh7YZiPkzxRuAgvVU=
 github.com/corazawaf/coraza-coreruleset/coraza/v3 v3.8.1 h1:Cd5JFZKRA22dh5coq5cBK/0mMEBvAkYjSvaxy+nkXYA=
 github.com/corazawaf/coraza-coreruleset/coraza/v3 v3.8.1/go.mod h1:NJ9zTdyOf9Cfmlerw1IGz4fiigwrrxuHMepWruwUKd0=
-github.com/corazawaf/coraza-coreruleset/crs/v4 v4.30.0 h1:XMYT7VOFM2VrpIKMUn4vFWyoFNYg1ZaYiexs76AmxzQ=
-github.com/corazawaf/coraza-coreruleset/crs/v4 v4.30.0/go.mod h1:1yaQUjecpEJ/cWXhJaFto+vRuezJCCfVxGQlaQxAGt0=
+github.com/corazawaf/coraza-coreruleset/crs/v4 v4.31.0 h1:aDNFD6+n84a7TdFF8yfWD8IUr9BsNC485130Mif9r78=
+github.com/corazawaf/coraza-coreruleset/crs/v4 v4.31.0/go.mod h1:1yaQUjecpEJ/cWXhJaFto+vRuezJCCfVxGQlaQxAGt0=
 github.com/corazawaf/coraza-coreruleset/lts/v4 v4.25.2 h1:St9mzibh5YL7f2c7FEhLO3hWhR/CYp3Gn6v2isNPpv8=
 github.com/corazawaf/coraza-coreruleset/lts/v4 v4.25.2/go.mod h1:hdqigYRImlj18PqTMb3AL4LnbysV8GRuNg1KA8FOT4c=
 github.com/corazawaf/coraza-coreruleset/plugins v0.1.0 h1:bnMVGGgG1K3UVbyYL6+mwd9wnjAhjSLAfrE9hx6PXIY=

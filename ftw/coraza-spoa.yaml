@@ -14,6 +14,8 @@ applications:
       SecAuditLogRelevantStatus "^(?:5)"
 
       # FTW config
+      SecDefaultAction "phase:1,log,auditlog,pass"
+      SecDefaultAction "phase:2,log,auditlog,pass"
       SecDefaultAction "phase:3,log,auditlog,pass"
       SecDefaultAction "phase:4,log,auditlog,pass"
       SecDefaultAction "phase:5,log,auditlog,pass"
