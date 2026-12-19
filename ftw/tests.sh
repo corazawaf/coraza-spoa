@@ -13,25 +13,25 @@ host=${1:-haproxy}
 health_url="http://${host}:8080"
 log_file='/build/ftw-haproxy.log'
 
-# Testing if the server is up
+# Testing if the server is up. HAProxy answers before the Coraza SPOA is
+# listening and denies with 500 until it can reach the agent, so any status
+# other than 200 is retried until the timeout.
 echo "[$step/$total_steps] Testing application reachability"
 status_code="000"
-while [[ "$status_code" -eq "000" ]]; do
+while true; do
   status_code=$(curl --write-out "%{http_code}" --silent --output /dev/null "$health_url")
-  sleep 1
-  echo -ne "[Wait] Waiting for response from $health_url. Timeout: ${max_retries}s   \r"
+  if [[ "$status_code" -eq "200" ]]; then
+    break
+  fi
   let "max_retries--"
   if [[ "$max_retries" -eq 0 ]]; then
-    echo "[Fail] Timeout waiting for response from $health_url, make sure the server is running."
+    echo "[Fail] Timeout waiting for status code 200 from ${health_url}, last status code was ${status_code}."
     echo "HAProxy Logs:" && cat "$log_file"
     exit 1
   fi
+  echo -ne "[Wait] Got status code ${status_code} from $health_url, expected 200. Timeout: ${max_retries}s   \r"
+  sleep 1
 done
-if [[ "${status_code}" -ne "200" ]]; then
-  echo "[Fail] Unexpected response with code ${status_code} from ${health_url}, expected 200."
-  echo "HAProxy Logs:" && cat "$log_file"
-  exit 1
-fi
 echo -e "\n[Ok] Got status code $status_code, expected 200. Ready to start."
 
 FTW_CLOUDMODE=${FTW_CLOUDMODE:-false}
