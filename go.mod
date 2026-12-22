@@ -4,8 +4,8 @@ go 1.26.0
 
 require (
 	github.com/corazawaf/coraza-coreruleset/coraza/v3 v3.9.0
-	github.com/corazawaf/coraza-coreruleset/crs/v4 v4.31.0
-	github.com/corazawaf/coraza-coreruleset/lts/v4 v4.25.2
+	github.com/corazawaf/coraza-coreruleset/crs/v4 v4.32.0
+	github.com/corazawaf/coraza-coreruleset/lts/v4 v4.25.3
 	github.com/corazawaf/coraza-coreruleset/plugins v0.1.0
 	github.com/corazawaf/coraza/v3 v3.9.0
 	github.com/dropmorepackets/haproxy-go v0.2.0
