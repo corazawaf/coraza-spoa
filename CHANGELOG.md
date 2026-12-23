@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.9.2](https://github.com/corazawaf/coraza-spoa/compare/v0.9.1...v0.9.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies in .github/workflows/release-please.yml ([#419](https://github.com/corazawaf/coraza-spoa/issues/419)) ([57cd5de](https://github.com/corazawaf/coraza-spoa/commit/57cd5de2974e03c23fe1bb390fece8684791e7bd))
+* **deps:** update corazawaf packages in go.mod ([#421](https://github.com/corazawaf/coraza-spoa/issues/421)) ([0ec98ec](https://github.com/corazawaf/coraza-spoa/commit/0ec98ec942038ed14d8f9d860816d98bd4b62ec1))
+* **deps:** update corazawaf packages to v3.8.2 ([974e829](https://github.com/corazawaf/coraza-spoa/commit/974e829e137f4f32e6c5e3b7daec1f774eaa876d))
+* **deps:** update corazawaf packages to v3.9.0 in go.mod ([#420](https://github.com/corazawaf/coraza-spoa/issues/420)) ([2161ac0](https://github.com/corazawaf/coraza-spoa/commit/2161ac02d653abb57bc8166945d2069e7acd1322))
+* **deps:** update module golang.org/x/net to v0.64.0 [security] ([381ab07](https://github.com/corazawaf/coraza-spoa/commit/381ab07a0feda6c948bf136af9936eb071c98c48))
+
 ## [0.9.1](https://github.com/corazawaf/coraza-spoa/compare/v0.9.0...v0.9.1) (2026-10-07)
 
 
