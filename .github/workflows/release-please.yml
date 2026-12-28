@@ -33,7 +33,7 @@ jobs:
       # dedicated GitHub App installed on corazawaf with contents/pull-requests/
       # issues write, scoped to this use.
       # Skipped for dry-run: the preview below never uses it.
-      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # ratchet:actions/create-github-app-token@v3.4.0
+      - uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # ratchet:actions/create-github-app-token@v3.5.0
         id: app-token
         if: inputs.dry-run != true
         with:
@@ -43,7 +43,7 @@ jobs:
           permission-pull-requests: write
           permission-issues: write
 
-      - uses: googleapis/release-please-action@668c1de704f17c706ec89857d41bc761a4835d9a # ratchet:googleapis/release-please-action@v5.0.2
+      - uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # ratchet:googleapis/release-please-action@v5.0.4
         if: inputs.dry-run != true
         with:
           token: ${{ steps.app-token.outputs.token }}
@@ -66,9 +66,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO_URL: ${{ github.repository }}
         run: |
-          # Pinned to the exact release-please version googleapis/release-please-action@v5.0.0
+          # Pinned to the exact release-please version googleapis/release-please-action@v5.0.4
           # bundles, so the preview matches what the real run above would compute.
-          npx --yes release-please@17.6.0 release-pr \
+          npx --yes release-please@17.13.1 release-pr \
             --token="${GITHUB_TOKEN}" \
             --repo-url="${REPO_URL}" \
             --config-file=.github/release-please-config.json \

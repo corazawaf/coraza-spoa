@@ -1,7 +1,7 @@
 # Copyright 2025 The OWASP Coraza contributors
 # SPDX-License-Identifier: Apache-2.0
 
-FROM ghcr.io/coreruleset/go-ftw:2.1.0@sha256:5161840d4af7a2ce7472d3f8da1e0ce622c12bc4828b55ecb8b3dd8f0786876f
+FROM ghcr.io/coreruleset/go-ftw:2.8.0@sha256:ff62bbaaa8f78ad32d223e9d4e9598d39df91987de352e03dca7f858e94deba4
 
 RUN apk update && apk add curl
 
