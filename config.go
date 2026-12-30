@@ -67,7 +67,18 @@ type config struct {
 func (c config) networkAddressFromBind() (network string, address string) {
 	bindUrl, err := url.Parse(c.Bind)
 	if err == nil {
-		return bindUrl.Scheme, bindUrl.Path
+		switch bindUrl.Scheme {
+		case "unix":
+			return "unix", bindUrl.Path
+		case "tcp", "tcp4", "tcp6":
+			// The address lives in the host part, not the path:
+			// url.Parse("tcp://127.0.0.1:9000") yields an empty path, and
+			// net.Listen("tcp", "") binds an ephemeral port on all interfaces.
+			return bindUrl.Scheme, bindUrl.Host
+		}
+		// Anything else is not one of our URL forms. Fall through so plain
+		// host:port values that happen to parse as a URL, such as
+		// "localhost:9000" (scheme "localhost"), are treated as TCP addresses.
 	}
 
 	return "tcp", c.Bind
